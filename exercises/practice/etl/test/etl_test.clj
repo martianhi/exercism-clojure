@@ -14,7 +14,7 @@
 
 (deftest transform_test_3
   (testing "multiple scores with multiple letters"
-    (is (= {"a" 1 "d" 2 "e" 1  "g" 2}
+    (is (= {"a" 1 "d" 2 "e" 1 "g" 2}
            (etl/transform {1 ["A" "E"], 2 ["D" "G"]})))))
 
 (deftest transform_test_4
